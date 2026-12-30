@@ -1,2 +1,3 @@
-# .github
-Organization profile and shared GitHub configuration for WasmiGen Analytics.
+# wasmigen/.github
+
+Private initially. Organisation templates. Public profile only after explicit approval.

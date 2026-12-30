@@ -1,0 +1,7 @@
+# Remplacer les placeholders par des comptes ou des équipes GitHub qui
+# existent réellement, puis décommenter. Un propriétaire inexistant
+# bloque les revues demandées automatiquement.
+#
+# *                    @<ORG_GITHUB>/<EQUIPE>
+# /.github/            @<ORG_GITHUB>/<EQUIPE>
+# /docs/               @<ORG_GITHUB>/<EQUIPE>
