@@ -31,13 +31,7 @@ des services payants, sur devis écrit fixe après validation.
 
 Site : https://wasmigen.com
 
-## Dépôts publics
-
-<!-- Ne lister ici que des dépôts réellement publics et maintenus.
-     Ne jamais inventer un dépôt, un client ou un résultat. -->
-
-| Dépôt | Description |
-|---|---|
+---|---|
 | `<NOM_DU_DEPOT>` | `<DESCRIPTION_COURTE>` |
 
 ---
